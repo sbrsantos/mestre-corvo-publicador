@@ -4,7 +4,7 @@ import json,os,sys,time,urllib.error,urllib.parse,urllib.request
 TOKEN=os.environ.get('IG_TOKEN','').strip()
 ANTIGA=TOKEN.startswith('IG')   # chave do Instagram Login; as novas (Unified Login) comecam com EAA
 API=os.environ.get('IG_API') or ('https://graph.instagram.com/v26.0' if ANTIGA else 'https://graph.facebook.com/v26.0')
-CONTA=os.environ.get('IG_CONTA','mestrecorvo_')
+CONTA=os.environ.get('IG_CONTA','omestrecorvo_')
 ESPERA=float(os.environ.get('IG_ESPERA','20'))
 
 def parar(msg):
