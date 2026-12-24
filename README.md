@@ -4,11 +4,13 @@ Publica os Reels do @mestrecorvo_ pela API oficial do Instagram. Codigo aberto (
 
 ## Preparar (uma vez, no computador)
 
-1. **Instagram:** deixe o @mestrecorvo_ como conta profissional, tipo Criador de conteudo.
-2. **Meta:** entre em developers.facebook.com, crie um app e escolha o caso de uso do Instagram (gerenciar mensagens e conteudo).
-3. No app, abra **API setup with Instagram login**. Adicione o @mestrecorvo_ e aceite o convite no Instagram, se ele pedir.
-4. Confira se a permissao `instagram_business_content_publish` esta incluida e toque em **Generate token**.
-5. **GitHub:** neste repositorio, abra Settings > Secrets and variables > Actions > New repository secret. Nome: `IG_TOKEN`. Valor: a chave.
+1. **Instagram:** deixe o @mestrecorvo_ publico e como conta profissional (Criador de conteudo).
+2. **App:** em developers.facebook.com/apps, toque em **Create App**. Caso de uso: **Manage messaging & content on Instagram**. Escolha ou crie um portfolio empresarial. Deixe o app em modo de desenvolvimento.
+3. **Conta no portfolio:** no Meta Business Suite, Settings > Business settings > Accounts > Instagram accounts > **Add**. Entre com o @mestrecorvo_.
+4. **Configuracao:** no app, Use cases > Customize > **API setup with Unified login** > **Create new configuration** > **Create from template**. Precisa incluir `instagram_basic` e `instagram_content_publish`.
+5. **Testador:** em Generate access tokens, **Add account**, papel **Instagram Tester**, usuario `mestrecorvo_`. Aceite o convite em instagram.com (site, nao app): Settings > Website permissions > Apps and websites > Tester invites.
+6. **Chave:** volte, atualize a pagina e toque em **Generate token**. Ela aparece uma vez so.
+7. **GitHub:** Settings > Secrets and variables > Actions > New repository secret. Nome: `IG_TOKEN`. Valor: a chave.
 
 Nunca coloque a chave em arquivo, conversa ou print. Os nomes dos menus da Meta podem mudar.
 
@@ -23,4 +25,4 @@ Ele so publica no @mestrecorvo_, nao repete um post com a mesma legenda e marca 
 ## Cuidados
 
 - O repositorio precisa ser publico, porque o Instagram baixa o video por link. Quem achar o link ve o video antes da estreia.
-- A chave vale 60 dias. Quando vencer, gere outra e troque o segredo `IG_TOKEN`.
+- A validade da chave segue a configuracao do app (no modelo padrao, nao vence). Se parar de funcionar, gere outra e troque o segredo `IG_TOKEN`.
