@@ -5,7 +5,7 @@ on:
       post:
         description: Qual video
         type: choice
-        options: [lei-01, lei-02, lei-03]
+        options: [lei-01, lei-02, lei-03, natal-2026]
       modo:
         description: Testar nao publica nada
         type: choice
