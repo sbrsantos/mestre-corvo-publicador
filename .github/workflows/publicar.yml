@@ -1,0 +1,28 @@
+name: Publicar no Instagram
+on:
+  workflow_dispatch:
+    inputs:
+      post:
+        description: Qual video
+        type: choice
+        options: [lei-01]
+      modo:
+        description: Testar nao publica nada
+        type: choice
+        options: [testar, publicar]
+        default: testar
+permissions:
+  contents: read
+concurrency:
+  group: instagram
+jobs:
+  publicar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 publicar.py "$POST" "$MODO"
+        env:
+          IG_TOKEN: ${{ secrets.IG_TOKEN }}
+          POST: ${{ inputs.post }}
+          MODO: ${{ inputs.modo }}
