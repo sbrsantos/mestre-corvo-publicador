@@ -5,7 +5,7 @@ on:
       post:
         description: Qual video
         type: choice
-        options: [lei-01, lei-02, lei-03, natal-2026, ceia-2026, lei-04, concha-2026, ventilador-2026, carro-2026, anonovo-2026, cooler-2026, raio-2026, silbon-2026]
+        options: [lei-01, lei-02, lei-03, natal-2026, ceia-2026, lei-04, concha-2026, ventilador-2026, carro-2026, anonovo-2026, cooler-2026, raio-2026, silbon-2026, lei-04-nova, saci-2026]
       modo:
         description: Testar nao publica nada
         type: choice
